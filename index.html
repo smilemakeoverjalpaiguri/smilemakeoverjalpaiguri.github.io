@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jalpaiguri Smile Makeover Studio | First & #1 Cosmetic Center</title>
+    <meta name="description" content="Jalpaiguri's Oldest & Most Trusted Esthetic Clinic (27+ Years). Expert in Digital Veneers, Wedding Smiles & Braceless Correction.">
+    <meta name="keywords" content="Smile Makeover Jalpaiguri, Wedding Smile Jalpaiguri, Digital Smile Design, Gap Teeth Fix, Dr S Roy, Cosmetic Dentist, Oldest Dental Clinic">
+    
+    <style>
+        :root {
+            --gold: #d4af37;
+            --dark: #0f0f0f;
+            --light: #f9f9f9;
+            --text: #333;
+            --green-pop: #2ecc71;
+        }
+        body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; margin: 0; padding: 0; background: var(--dark); color: white; text-align: center; padding-bottom: 80px; }
+        
+        /* HEADER */
+        header { background: rgba(0,0,0,0.95); padding: 10px 20px; position: sticky; top: 0; border-bottom: 1px solid var(--gold); z-index: 1000; box-shadow: 0 4px 10px rgba(0,0,0,0.5); display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.1rem; letter-spacing: 1px; color: var(--gold); text-transform: uppercase; font-weight: 300; text-align: left; line-height: 1.2; }
+        
+        /* NAP BOX */
+        .header-center { display: flex; justify-content: center; }
+        .nap-box { display: flex; align-items: center; gap: 10px; border: 1px solid var(--gold); padding: 5px 12px; border-radius: 4px; text-decoration: none; background: rgba(212, 175, 55, 0.05); transition: 0.3s; }
+        .nap-box:hover { background: rgba(212, 175, 55, 0.2); }
+        .direction-arrow { color: var(--green-pop); font-size: 18px; animation: bounceRight 1s infinite; }
+        .nap-text-group { text-align: left; }
+        .nap-label { display: block; color: var(--gold); font-size: 8px; font-weight: bold; letter-spacing: 1px; text-transform: uppercase; }
+        .nap-address { display: block; color: #fff; font-size: 11px; font-weight: 500; }
+        @keyframes bounceRight { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(3px); } }
+
+        /* BUTTONS */
+        .header-actions { display: flex; gap: 8px; align-items: center; }
+        .head-btn { padding: 6px 12px; font-size: 11px; text-decoration: none; border-radius: 2px; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; transition: 0.3s; }
+        .btn-book-top { background: var(--gold); color: white; border: 1px solid var(--gold); }
+        .btn-call-top { background: transparent; color: var(--gold); border: 1px solid var(--gold); }
+        .btn-wa-icon { font-size: 18px; text-decoration: none; margin-left: 5px; }
+
+        @media (max-width: 650px) { .header-center { display: none; } .btn-call-top { display: none; } }
+
+        /* HERO */
+        .hero { padding: 120px 20px 80px 20px; background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1606811971618-4486d14f3f72?auto=format&fit=crop&w=800&q=80'); background-size: cover; background-position: center; }
+        h1 { font-size: 2.5rem; margin-bottom: 10px; font-weight: 100; text-shadow: 0 2px 10px rgba(0,0,0,0.5); color: #fff; }
+        .subtext { color: #d4af37; font-size: 1.1rem; margin-bottom: 30px; letter-spacing: 2px; text-transform: uppercase; }
+        
+        /* APP CONTAINER */
+        .app-container { background: white; color: var(--text); max-width: 500px; margin: -50px auto 40px; padding: 30px; border-radius: 5px; box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3); position: relative; z-index: 500; }
+        
+        .upload-box { border: 2px dashed #ddd; padding: 30px; border-radius: 5px; margin-bottom: 20px; cursor: pointer; transition: 0.3s; }
+        .upload-box:hover { border-color: var(--gold); background: #fffcf0; }
+        .upload-icon { font-size: 40px; color: var(--gold); display: block; margin-bottom: 10px; }
+        
+        .control-group { text-align: left; margin-bottom: 20px; }
+        label { font-size: 12px; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 8px; color: #555; }
+        select, input { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 0; font-size: 16px; background: #fff; box-sizing: border-box; }
+        
+        .gold-btn { background: var(--gold); color: white; padding: 15px 30px; border: none; font-size: 16px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; width: 100%; transition: 0.3s; font-weight: bold; box-sizing: border-box; display:block; text-decoration:none; margin-bottom:15px; }
+        .gold-btn:hover { background: #b5952f; }
+
+        .outline-btn { background: transparent; border: 2px solid var(--gold); color: var(--gold); }
+        .outline-btn:hover { background: #fffcf0; color: #b5952f; border-color: #b5952f; }
+
+        .result-box { display: block; background: #1a1a1a; color: white; padding: 25px; margin-top: 20px; border: 1px solid var(--gold); border-radius: 4px; }
+        
+        /* FOOTER NAV */
+        .footer-nav { position: fixed; bottom: 0; left: 0; width: 100%; background: var(--gold); display: flex; z-index: 1000; }
+        .nav-item { flex: 1; padding: 15px 5px; color: white; text-decoration: none; font-weight: bold; text-transform: uppercase; font-size: 12px; text-align: center; border-right: 1px solid rgba(255,255,255,0.2); }
+        .nav-item:nth-child(1), .nav-item:nth-child(2) { background: #b5952f; }
+        
+        /* MAP SECTION */
+        .map-section { padding: 50px 20px; background: #111; color: #aaa; border-top: 1px solid #333; }
+        .map-title { color: var(--gold); margin-top:0; font-size: 1.4rem; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 5px; }
+        .map-subtitle { font-size: 0.9rem; color: #fff; margin-bottom: 20px; font-weight: 500; margin-top: 0; }
+        .map-address { font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px; color: #ccc; }
+        iframe { width: 100%; height: 350px; border: 0; border-radius: 4px; filter: grayscale(100%) invert(90%); border: 1px solid #333; }
+        
+        #previewImg { width: 100%; max-height: 300px; object-fit: cover; display: none; border: 5px solid var(--gold); margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Dr. S. Roy <span style="color:white; font-size:0.5em; display:block; letter-spacing:2px; margin-top:2px;">Smile Makeover</span></div>
+        <div class="header-center">
+            <a href="https://maps.app.goo.gl/wKr9LJbUsqLs4t9F9" target="_blank" class="nap-box">
+                <span class="direction-arrow">➤</span>
+                <div class="nap-text-group">
+                    <span class="nap-label">Get Directions</span>
+                    <span class="nap-address">Pahari Para, Jalpaiguri</span>
+                </div>
+            </a>
+        </div>
+        <div class="header-actions">
+            <a href="https://dentistjalpaiguri.github.io/appointment.html" class="head-btn btn-book-top">Book Online</a>
+            <a href="tel:+918918935056" class="head-btn btn-call-top">Call</a>
+            <a href="https://wa.me/918918935056" class="btn-wa-icon">💬</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>SMILE MAKEOVER</h1>
+        <p class="subtext">Jalpaiguri's Premier Digital Aesthetic Center</p>
+    </section>
+
+    <div class="app-container">
+        <div id="step1">
+            <h3 style="margin-top: 0; color: var(--gold);">Step 1: Analyze Your Smile</h3>
+            <p style="font-size: 14px; color: #777;">Upload a selfie to start your transformation.</p>
+            <div class="upload-box" onclick="document.getElementById('fileInput').click()">
+                <span class="upload-icon">📷</span>
+                <span>Tap to Upload Selfie</span>
+                <input type="file" id="fileInput" accept="image/*" style="display: none;" onchange="showPreview(this)">
+            </div>
+            <img id="previewImg">
+            <div class="control-group">
+                <label>What is your main concern?</label>
+                <select id="issueSelect">
+                    <option value="gap">Close Gaps / Spaces</option>
+                    <option value="yellow">Yellow / Stained Teeth</option>
+                    <option value="crooked">Crooked / Alignment</option>
+                    <option value="shape">Small / Broken Teeth</option>
+                    <option value="wedding">Full Wedding Makeover</option>
+                </select>
+            </div>
+            <button class="gold-btn" onclick="goToStep2()">Next: Choose Style</button>
+        </div>
+
+        <div id="step2" style="display: none;">
+            <h3 style="margin-top: 0; color: var(--gold);">Step 2: Choose Your Look</h3>
+            <div class="control-group">
+                <label>Select Shade (Whiteness)</label>
+                <select id="shadeSelect">
+                    <option>Natural White (A1)</option>
+                    <option>Hollywood Bleach (BL1)</option>
+                    <option>Warm White (A2)</option>
+                </select>
+            </div>
+            <div class="control-group">
+                <label>Select Shape Character</label>
+                <select id="shapeSelect">
+                    <option>Soft (Rounded Edges - Youthful)</option>
+                    <option>Bold (Square Edges - Masculine)</option>
+                    <option>Dominant (Longer Centrals)</option>
+                </select>
+            </div>
+            <button class="gold-btn" onclick="generatePlan()">✨ Generate Treatment Plan</button>
+        </div>
+
+        <div id="step3" style="display: none;">
+            <h3 style="color: var(--gold); margin-top:0;">Your Digital Plan</h3>
+            <p style="font-size:14px; color:#555;">Based on your analysis, Dr. S. Roy recommends:</p>
+            <div class="result-box">
+                <h2 id="planTitle" style="margin:0; font-weight:100; color:white;"></h2>
+                <hr style="border-color: #444; margin: 15px 0;">
+                <p id="planDetails" style="font-size: 14px; color: #ccc; line-height:1.5;"></p>
+                <div class="price-tag" id="priceEst"></div>
+            </div>
+            <br>
+            <a id="waLink" href="#" class="gold-btn">📅 Book Consultation (₹500)</a>
+            <a href="https://maps.app.goo.gl/wKr9LJbUsqLs4t9F9" target="_blank" class="gold-btn outline-btn">📍 Get Clinic Direction</a>
+            <p onclick="location.reload()" style="font-size:12px; color:#999; margin-top:15px; cursor:pointer; text-decoration:underline;">Start Over</p>
+        </div>
+    </div>
+
+    <div style="text-align: center; padding: 50px 20px; background: #080808; border-top: 1px solid #333; margin-bottom: 0;">
+        <h4 style="color: #d4af37; margin-bottom: 10px; font-size: 1rem; letter-spacing: 2px; text-transform: uppercase;">Follow Our Artistry</h4>
+        <p style="color: #666; font-size: 11px; margin-bottom: 25px;">See Real Makeovers on Instagram & YouTube</p>
+        <div style="display: flex; justify-content: center; gap: 25px;">
+            <a href="https://www.instagram.com/drsudipsdentalclinic" target="_blank" style="transition: 0.3s; opacity: 0.9;">
+                <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" width="30" style="filter: invert(75%) sepia(36%) saturate(674%) hue-rotate(2deg) brightness(90%) contrast(88%);" alt="Instagram">
+            </a>
+            <a href="https://www.youtube.com/@dentistjalpaiguri" target="_blank" style="transition: 0.3s; opacity: 0.9;">
+                <img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" width="30" style="filter: invert(75%) sepia(36%) saturate(674%) hue-rotate(2deg) brightness(90%) contrast(88%);" alt="YouTube">
+            </a>
+            <a href="https://x.com/SmileJalpaiguri" target="_blank" style="transition: 0.3s; opacity: 0.9;">
+                <img src="https://cdn-icons-png.flaticon.com/512/5969/5969020.png" width="30" style="filter: invert(75%) sepia(36%) saturate(674%) hue-rotate(2deg) brightness(90%) contrast(88%);" alt="X">
+            </a>
+            <a href="https://www.facebook.com/bestdentalclinic.Jalpaiguridentalclinic.smile" target="_blank" style="transition: 0.3s; opacity: 0.9;">
+                <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" width="30" style="filter: invert(75%) sepia(36%) saturate(674%) hue-rotate(2deg) brightness(90%) contrast(88%);" alt="Facebook">
+            </a>
+        </div>
+        <div style="margin-top: 30px; border: 1px solid #333; padding: 15px; display: inline-block;">
+            <p style="color: #aaa; font-size: 10px; letter-spacing: 1px; margin: 0; line-height: 1.6;">
+                DR. SUDIP ROY<br>
+                <span style="color: #d4af37;">Certified Dental Implantologist</span><br>
+                27+ Years Experience
+            </p>
+        </div>
+    </div>
+
+    <div class="map-section">
+        <h4 class="map-title">Dr. S. Roy's SMILE Dental Clinic</h4>
+        <p class="map-subtitle">Jalpaiguri’s First & #1 Digital Smile Makeover & Multispeciality Centre</p>
+        <p class="map-address">
+            📍 Pahari Para, Near V-Mart,<br>
+            Opp. ANGIRA Apartment & Net Plaza,<br>
+            Jalpaiguri – 735101, West Bengal
+        </p>
+        <iframe width="100%" height="350" src="https://www.google.com/maps?q=Dr.+S.+Roy's+SMILE+Dental+Clinic,+Jalpaiguri&output=embed" frameborder="0" scrolling="no" marginheight="0" marginwidth="0"></iframe>
+    </div>
+
+    <div style="text-align: center; margin-top: 15px; padding-bottom: 20px;">
+        <p style="font-size: 11px; color: #888;">
+            Need General Dentistry or Pain Relief? <br>
+            <a href="https://bestdentistjalpaiguri.github.io/" target="_blank" style="color: #fff; text-decoration: underline;">
+                🏥 Visit Our Emergency & General Clinic
+            </a>
+        </p>
+    </div>
+
+    <div class="footer-nav">
+        <a href="tel:+918918935056" class="nav-item">📞 Call</a>
+        <a href="https://dentistjalpaiguri.github.io/appointment.html" class="nav-item">📅 Book</a>
+        <a href="https://wa.me/918918935056" class="nav-item">💬 WhatsApp</a>
+    </div>
+
+    <script>
+        var myPhone = "918918935056";
+
+        function showPreview(input) {
+            if (input.files && input.files[0]) {
+                var reader = new FileReader();
+                reader.onload = function(e) {
+                    var img = document.getElementById('previewImg');
+                    img.src = e.target.result;
+                    img.style.display = 'block';
+                }
+                reader.readAsDataURL(input.files[0]);
+            }
+        }
+
+        function goToStep2() {
+            document.getElementById('step1').style.display = 'none';
+            document.getElementById('step2').style.display = 'block';
+        }
+
+        function generatePlan() {
+            document.getElementById('step2').style.display = 'none';
+            document.getElementById('step3').style.display = 'block';
+
+            var issue = document.getElementById('issueSelect').value;
+            var shade = document.getElementById('shadeSelect').value;
+            var title = document.getElementById('planTitle');
+            var details = document.getElementById('planDetails');
+            var price = document.getElementById('priceEst');
+            var btn = document.getElementById('waLink');
+
+            // --- STRATEGY: CONSULTATION FIRST ---
+            var pricingHtml = `
+                <div style="border: 1px dashed #d4af37; padding: 15px; margin: 15px 0; background: rgba(255,255,255,0.05);">
+                    <div style="display:flex; justify-content:space-between; border-bottom:1px solid #444; padding-bottom:10px; margin-bottom:10px;">
+                        <span style="font-size:15px; color:#fff;">Doctor Consultation:</span>
+                        <span style="font-size:15px; color:#d4af37; font-weight:bold;">₹500</span>
+                    </div>
+                    <div style="display:flex; justify-content:space-between;">
+                        <span style="font-size:13px; color:#ccc;">Treatment Starts @</span>
+                        <span style="font-size:13px; color:#fff; font-weight:bold;">₹1,500*</span>
+                    </div>
+                </div>
+                <p style="font-size: 11px; color: #888; text-align: left; line-height: 1.4;">
+                    *Exact cost given after <b>3D Analysis</b> and checkup.
+                </p>
+            `;
+
+            if (issue === 'gap' || issue === 'shape') {
+                title.innerText = "Digital Veneers / Laminates";
+                details.innerHTML = "To correct the shape and close gaps, we recommend <b>E-Max Ceramic Veneers</b> in shade " + shade + ".";
+                btn.href = "https://wa.me/" + myPhone + "?text=Hi Dr. Roy, I want to book a consultation for Veneers (Smile Makeover).";
+            } 
+            else if (issue === 'yellow') {
+                title.innerText = "Laser Smile Brightening";
+                details.innerHTML = "For " + shade + " results, we recommend our <b>Zoom Advanced Laser Whitening</b> session.";
+                btn.href = "https://wa.me/" + myPhone + "?text=Hi Dr. Roy, I want to book a consultation for Laser Whitening.";
+            }
+            else if (issue === 'wedding') {
+                title.innerText = "The 'Wedding Ready' Package";
+                details.innerHTML = "A combination of <b>Digital Cleaning + Whitening + Composite Bonding</b> for immediate results.";
+                btn.href = "https://wa.me/" + myPhone + "?text=Hi Dr. Roy, I need a consultation for the Wedding Smile Package.";
+            }
+            else {
+                title.innerText = "Digital Zirconia Makeover";
+                details.innerHTML = "For alignment issues, we recommend <b>Metal-Free Zirconia Crowns</b> designed digitally.";
+                btn.href = "https://wa.me/" + myPhone + "?text=Hi Dr. Roy, I want to book a consultation for Zirconia Crowns.";
+            }
+
+            price.innerHTML = pricingHtml;
+        }
+    </script>
+
+</body>
+</html>
